@@ -1,4 +1,4 @@
 dotnet new console -o AppName ->For building App
 dotnet run->For running the App
 https://www.youtube.com/watch?v=SuLiu5AK9Ps&t=1077s->link
-
+https://chatgpt.com/share/6891edb5-8290-8002-83d2-ae2c4a915a4a

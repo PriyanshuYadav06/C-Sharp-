@@ -12,3 +12,18 @@ C:\Users\pc\OneDrive\Desktop\C#\HelloWorldApp\obj\Debug\net9.0\refint\HelloWorld
 C:\Users\pc\OneDrive\Desktop\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.pdb
 C:\Users\pc\OneDrive\Desktop\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.genruntimeconfig.cache
 C:\Users\pc\OneDrive\Desktop\C#\HelloWorldApp\obj\Debug\net9.0\ref\HelloWorldApp.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.exe
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.deps.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.pdb
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.sourcelink.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\refint\HelloWorldApp.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.pdb
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\HelloWorldApp\obj\Debug\net9.0\ref\HelloWorldApp.dll

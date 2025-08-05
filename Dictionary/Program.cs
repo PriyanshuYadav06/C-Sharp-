@@ -4,6 +4,7 @@ class Program
 {
     static void Main()
     {
+        // syntax
         Dictionary<string, int> studentMarks = new Dictionary<string, int>();
 
         // Adding key-value pairs

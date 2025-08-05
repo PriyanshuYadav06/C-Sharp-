@@ -13,7 +13,7 @@ class Program
         Console.WriteLine($"x>y:{x > y}");
         Console.WriteLine($"x>y:{!(x > y)}");
         Console.WriteLine($"x>5 && y<5:{x > 5 && y < 5}");
-        Console.WriteLine($"x>5 || y>5:{x > 5 || y > 5}");  
+        Console.WriteLine($"x>5 || y>5:{x > 5 || y > 5}");
         // MINI-TASk
         Console.Write("Enter num1:");
         int num1 = Convert.ToInt32(Console.ReadLine());

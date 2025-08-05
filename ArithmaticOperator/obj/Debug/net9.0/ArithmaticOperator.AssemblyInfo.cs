@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArithmaticOperator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5db160dadaaaece35802e2b2648170d27b318601")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArithmaticOperator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArithmaticOperator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

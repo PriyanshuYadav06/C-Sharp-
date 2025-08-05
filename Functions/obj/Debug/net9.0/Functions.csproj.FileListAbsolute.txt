@@ -12,3 +12,18 @@ c:\Users\pc\OneDrive\Desktop\C#\Functions\obj\Debug\net9.0\refint\Functions.dll
 c:\Users\pc\OneDrive\Desktop\C#\Functions\obj\Debug\net9.0\Functions.pdb
 c:\Users\pc\OneDrive\Desktop\C#\Functions\obj\Debug\net9.0\Functions.genruntimeconfig.cache
 c:\Users\pc\OneDrive\Desktop\C#\Functions\obj\Debug\net9.0\ref\Functions.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\bin\Debug\net9.0\Functions.exe
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\bin\Debug\net9.0\Functions.deps.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\bin\Debug\net9.0\Functions.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\bin\Debug\net9.0\Functions.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\bin\Debug\net9.0\Functions.pdb
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.sourcelink.json
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\refint\Functions.dll
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.pdb
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\Functions.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\CODE\Web-Dev-Code 2.0\Back-end\C#\Functions\obj\Debug\net9.0\ref\Functions.dll
