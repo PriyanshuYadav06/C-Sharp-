@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\bin\Debug\net9.0\Dictionary.exe
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\bin\Debug\net9.0\Dictionary.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\bin\Debug\net9.0\Dictionary.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\bin\Debug\net9.0\Dictionary.dll
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\bin\Debug\net9.0\Dictionary.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.dll
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\refint\Dictionary.dll
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\Dictionary.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\Dictionary\obj\Debug\net9.0\ref\Dictionary.dll

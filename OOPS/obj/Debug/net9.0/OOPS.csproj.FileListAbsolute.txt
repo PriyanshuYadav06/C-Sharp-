@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\bin\Debug\net9.0\OOPS.exe
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\bin\Debug\net9.0\OOPS.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\bin\Debug\net9.0\OOPS.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\bin\Debug\net9.0\OOPS.dll
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\bin\Debug\net9.0\OOPS.pdb
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.dll
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\refint\OOPS.dll
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.pdb
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\OOPS.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\OOPS\obj\Debug\net9.0\ref\OOPS.dll

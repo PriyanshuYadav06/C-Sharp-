@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\bin\Debug\net9.0\TryCatch.exe
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\bin\Debug\net9.0\TryCatch.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\bin\Debug\net9.0\TryCatch.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\bin\Debug\net9.0\TryCatch.dll
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\bin\Debug\net9.0\TryCatch.pdb
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.dll
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\refint\TryCatch.dll
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.pdb
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\TryCatch.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\TryCatch\obj\Debug\net9.0\ref\TryCatch.dll

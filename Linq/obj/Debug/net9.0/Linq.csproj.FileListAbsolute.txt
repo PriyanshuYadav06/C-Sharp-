@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\Linq\bin\Debug\net9.0\Linq.exe
+c:\Users\pc\OneDrive\Desktop\C#\Linq\bin\Debug\net9.0\Linq.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\Linq\bin\Debug\net9.0\Linq.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\Linq\bin\Debug\net9.0\Linq.dll
+c:\Users\pc\OneDrive\Desktop\C#\Linq\bin\Debug\net9.0\Linq.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.dll
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\refint\Linq.dll
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\Linq.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\Linq\obj\Debug\net9.0\ref\Linq.dll

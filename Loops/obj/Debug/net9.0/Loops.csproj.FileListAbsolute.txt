@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\Loops\bin\Debug\net9.0\Loops.exe
+c:\Users\pc\OneDrive\Desktop\C#\Loops\bin\Debug\net9.0\Loops.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\Loops\bin\Debug\net9.0\Loops.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\Loops\bin\Debug\net9.0\Loops.dll
+c:\Users\pc\OneDrive\Desktop\C#\Loops\bin\Debug\net9.0\Loops.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.dll
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\refint\Loops.dll
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\Loops.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\Loops\obj\Debug\net9.0\ref\Loops.dll

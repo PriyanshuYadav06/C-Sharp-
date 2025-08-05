@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\List\bin\Debug\net9.0\List.exe
+c:\Users\pc\OneDrive\Desktop\C#\List\bin\Debug\net9.0\List.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\List\bin\Debug\net9.0\List.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\List\bin\Debug\net9.0\List.dll
+c:\Users\pc\OneDrive\Desktop\C#\List\bin\Debug\net9.0\List.pdb
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.dll
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\refint\List.dll
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.pdb
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\List.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\List\obj\Debug\net9.0\ref\List.dll

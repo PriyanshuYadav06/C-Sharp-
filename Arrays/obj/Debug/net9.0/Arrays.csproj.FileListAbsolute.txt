@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\bin\Debug\net9.0\Arrays.exe
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\bin\Debug\net9.0\Arrays.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\bin\Debug\net9.0\Arrays.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\bin\Debug\net9.0\Arrays.dll
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\bin\Debug\net9.0\Arrays.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.dll
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\refint\Arrays.dll
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.pdb
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\Arrays.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\Arrays\obj\Debug\net9.0\ref\Arrays.dll

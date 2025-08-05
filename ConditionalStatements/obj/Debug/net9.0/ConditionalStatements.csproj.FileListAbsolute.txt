@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\bin\Debug\net9.0\ConditionalStatements.exe
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\bin\Debug\net9.0\ConditionalStatements.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\bin\Debug\net9.0\ConditionalStatements.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\bin\Debug\net9.0\ConditionalStatements.dll
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\bin\Debug\net9.0\ConditionalStatements.pdb
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.dll
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\refint\ConditionalStatements.dll
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.pdb
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ConditionalStatements.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\ConditionalStatements\obj\Debug\net9.0\ref\ConditionalStatements.dll

@@ -1,0 +1,14 @@
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\bin\Debug\net9.0\ArithmaticOperator.exe
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\bin\Debug\net9.0\ArithmaticOperator.deps.json
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\bin\Debug\net9.0\ArithmaticOperator.runtimeconfig.json
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\bin\Debug\net9.0\ArithmaticOperator.dll
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\bin\Debug\net9.0\ArithmaticOperator.pdb
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.AssemblyInfoInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.AssemblyInfo.cs
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.csproj.CoreCompileInputs.cache
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.dll
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\refint\ArithmaticOperator.dll
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.pdb
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ArithmaticOperator.genruntimeconfig.cache
+c:\Users\pc\OneDrive\Desktop\C#\ArithmaticOperator\obj\Debug\net9.0\ref\ArithmaticOperator.dll

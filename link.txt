@@ -1,0 +1,4 @@
+dotnet new console -o AppName ->For building App
+dotnet run->For running the App
+https://www.youtube.com/watch?v=SuLiu5AK9Ps&t=1077s->link
+
